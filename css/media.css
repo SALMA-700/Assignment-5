@@ -1,0 +1,221 @@
+@media screen and (max-width: 640px) {
+  .container {
+    width: 100%;
+    margin: auto;
+    padding: 10px;
+  }
+  .header {
+    display: none;
+  }
+  .status-bar .container .logo {
+    flex-wrap: nowrap;
+    font-size: 7px;
+    justify-content: flex-start;
+    width: 100%;
+    padding: 0;
+    margin: 5px;
+  }
+  .status-bar .container .logo .logo-img {
+    padding: 10px;
+    border-radius: 6px;
+  }
+  .status-bar .container .online {
+    padding-right: 0;
+  }
+  .status-bar .container .status {
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    grid-template-areas: " user user  online logo  logo";
+    gap: 10px;
+    padding: 15px;
+  }
+  .status-bar .container .logo .logo-name {
+    font-size: 9px;
+  }
+  .status-bar .container .status .user-profile .profile {
+    justify-content: space-between;
+    gap: 5px;
+    flex-wrap: nowrap;
+  }
+  .status-bar .container .status .user-profile .profile .user {
+    width: 60%;
+    padding: 0;
+    flex-wrap: nowrap;
+  }
+  .status-bar .container .status .user-profile .profile .user .img {
+    width: 25%;
+  }
+  .status-bar .container .status .user-profile .profile .user .user-name span {
+    display: none;
+  }
+  .container .grid {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "recent-activety "
+      "table "
+      "mounth-efforts  "
+      "overview "
+      "salary-vs-payment"
+      "sammray"
+      "debit-cards";
+  }
+  .container .grid .debit-cards .card {
+    width: 100%;
+  }
+  .recent-activety {
+    width: 100%;
+  }
+  .payment .container {
+    gap: 15px;
+  }
+  .payment .container .card {
+    width: 100%;
+  }
+}
+@media screen and (min-width: 640px) and (max-width: 768px) {
+  .container {
+    width: 93%;
+  }
+  .header {
+    width: 8%;
+  }
+  .header h1,
+  .header span,
+  .header ul li span {
+    display: none;
+  }
+  /* .header .logo{
+        margin-left: 5px;
+    } */
+  .header .nav-bar ul li i,
+  .header .logo i {
+    margin-left: 0;
+    margin-right: 10px;
+    font-size: 10px;
+    padding: 0;
+  }
+  .header .logo i {
+    font-size: 13px;
+  }
+  .header .logo .logo-img {
+    padding: 10px;
+    font-size: 12px;
+    border-radius: 5px;
+  }
+  .header .logo .logo-img i {
+    margin-right: 0;
+  }
+  .header ul li {
+    padding: 7px 0px;
+  }
+
+  .header ul li i {
+    padding: 5px;
+  }
+  .status-bar .container .logo {
+    flex-wrap: nowrap;
+    font-size: 7px;
+    justify-content: stretch;
+    width: fit-content;
+  }
+  .status-bar .container .status {
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-areas: " user user user   online online   logo logo";
+  }
+  .status-bar .container .status .user-profile .profile {
+    justify-content: space-between;
+    gap: 5px;
+    flex-wrap: nowrap;
+  }
+  .status-bar .container .status .user-profile .profile .user {
+    width: 60%;
+    padding: 0;
+    flex-wrap: nowrap;
+  }
+  .payment .container .card p {
+    font-size: 18px;
+  }
+  .container .grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "recent-activety salary-vs-payment"
+      "table table"
+      "mounth-efforts  sammray"
+      "overview  debit-cards";
+  }
+  .container .grid .debit-cards .card {
+    width: 100%;
+  }
+  .recent-activety {
+    width: 100%;
+  }
+  .recent-activety .cards .card {
+    gap: 5px;
+  }
+  .recent-activety .cards .card {
+    padding: 5px 10px 5px;
+  }
+  .recent-activety .cards .card .info {
+    width: 70%;
+  }
+  .container .grid .salary-vs-payment {
+    padding: 20px;
+  }
+}
+@media screen and (min-width: 768px) and (max-width: 1040px) {
+  .container {
+    width: 93%;
+  }
+  .header {
+    width: 8%;
+  }
+  .header h1,
+  .header span,
+  .header ul li span {
+    display: none;
+  }
+  .header .nav-bar ul li i,
+  .header .logo i {
+    margin-left: 0;
+    margin-right: 10px;
+    font-size: 10px;
+    padding: 0;
+  }
+  .header .logo i {
+    font-size: 13px;
+  }
+  .header .logo .logo-img {
+    padding: 10px;
+    font-size: 12px;
+    border-radius: 5px;
+  }
+  .header .logo .logo-img i {
+    margin-right: 0;
+  }
+  .header ul li {
+    padding: 7px 0px;
+  }
+
+  .header ul li i {
+    padding: 5px;
+  }
+  .container .grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "recent-activety salary-vs-payment"
+      "table table"
+      "mounth-efforts  sammray"
+      "overview  debit-cards";
+  }
+  .container .grid .debit-cards .card {
+    width: 100%;
+  }
+  .recent-activety {
+    width: 100%;
+  }
+  .status-bar .container .status .user-profile .profile {
+    flex-wrap: nowrap;
+  }
+  .container .grid .salary-vs-payment {
+    padding: 20px;
+  }
+}
